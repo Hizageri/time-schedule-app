@@ -28,6 +28,7 @@ docs/
   adr/                     ADR（設計・技術・アーキテクチャを選んだ理由と、選ばなかった案）。README.md が一覧、0000-template.md がひな形。steering は「今どうなっているか」、ADR は「なぜそうしたか」。毎回は読まず、必要なときに読む
   archive/                 cc-sdd に切り替える前の設計書（もう更新しない）
   用語集.md                作者の言葉で書いた用語の説明
+  開発の工夫.md            入れた工夫と効果の記録（AI が勝手な判断で進めないための工夫、セキュリティと個人情報を守る工夫）。ADR が「なぜ選んだか」、こちらは「何が良くなったか」。spec が終わるたびに足す
 scripts/
   build_reviews.js         口コミ JSON とプロンプト用科目一覧の再生成
   build_syllabus.ts        シラバスの変換：syllabus.json → course_conditions.json（共通の形の科目の条件）。npm run build:syllabus
